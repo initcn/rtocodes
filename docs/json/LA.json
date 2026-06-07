@@ -1,0 +1,17 @@
+{
+  "State": "Ladakh",
+  "districts": {
+    "D1": "Ladakh",
+    "D_Special": "Special/Statewide"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D1", "LA01", "Kargil Arto"],
+    ["D1", "LA02", "Leh Arto"],
+    ["D_Special", "LA999", "State Transport Authority"]
+  ]
+}

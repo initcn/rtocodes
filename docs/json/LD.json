@@ -1,0 +1,22 @@
+{
+  "State": "Lakshadweep",
+  "districts": {
+    "D1": "Lakshadweep"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D1", "LD01", "Kavaratti"],
+    ["D1", "LD02", "Agatti"],
+    ["D1", "LD03", "Amini"],
+    ["D1", "LD04", "Androth"],
+    ["D1", "LD05", "Kadmat"],
+    ["D1", "LD06", "Kiltan"],
+    ["D1", "LD07", "Kalpeni"],
+    ["D1", "LD08", "Kalpeni"],
+    ["D1", "LD09", "Minicoy"]
+  ]
+}

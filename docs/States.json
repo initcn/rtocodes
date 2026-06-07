@@ -1,0 +1,146 @@
+[
+  {
+    "Code": "AN",
+    "State": "Andaman and Nicobar"
+  },
+  {
+    "Code": "AP",
+    "State": "Andhra Pradesh"
+  },
+  {
+    "Code": "AR",
+    "State": "Arunachal Pradesh"
+  },
+  {
+    "Code": "AS",
+    "State": "Assam"
+  },
+  {
+    "Code": "BR",
+    "State": "Bihar"
+  },
+  {
+    "Code": "CH",
+    "State": "Chandigarh"
+  },
+  {
+    "Code": "CG",
+    "State": "Chhattisgarh"
+  },
+  {
+    "Code": "DD",
+    "State": "Dadra and Nagar Haveli and Daman and Diu"
+  },
+  {
+    "Code": "DL",
+    "State": "Delhi"
+  },
+  {
+    "Code": "GA",
+    "State": "Goa"
+  },
+  {
+    "Code": "GJ",
+    "State": "Gujarat"
+  },
+  {
+    "Code": "HR",
+    "State": "Haryana"
+  },
+  {
+    "Code": "HP",
+    "State": "Himachal Pradesh"
+  },
+  {
+    "Code": "JK",
+    "State": "Jammu \u0026 Kashmir"
+  },
+  {
+    "Code": "JH",
+    "State": "Jharkhand"
+  },
+  {
+    "Code": "KA",
+    "State": "Karnataka"
+  },
+  {
+    "Code": "KL",
+    "State": "Kerala"
+  },
+  {
+    "Code": "LA",
+    "State": "Ladakh"
+  },
+  {
+    "Code": "LD",
+    "State": "Lakshadweep"
+  },
+  {
+    "Code": "MP",
+    "State": "Madhya Pradesh"
+  },
+  {
+    "Code": "MH",
+    "State": "Maharashtra"
+  },
+  {
+    "Code": "MN",
+    "State": "Manipur"
+  },
+  {
+    "Code": "ML",
+    "State": "Meghalaya"
+  },
+  {
+    "Code": "MZ",
+    "State": "Mizoram"
+  },
+  {
+    "Code": "NL",
+    "State": "Nagaland"
+  },
+  {
+    "Code": "OD",
+    "State": "Odisha"
+  },
+  {
+    "Code": "PY",
+    "State": "Puducherry"
+  },
+  {
+    "Code": "PB",
+    "State": "Punjab"
+  },
+  {
+    "Code": "RJ",
+    "State": "Rajasthan"
+  },
+  {
+    "Code": "SK",
+    "State": "Sikkim"
+  },
+  {
+    "Code": "TN",
+    "State": "Tamil Nadu"
+  },
+  {
+    "Code": "TG",
+    "State": "Telangana"
+  },
+  {
+    "Code": "TR",
+    "State": "Tripura"
+  },
+  {
+    "Code": "UP",
+    "State": "Uttar Pradesh"
+  },
+  {
+    "Code": "UK",
+    "State": "Uttarakhand"
+  },
+  {
+    "Code": "WB",
+    "State": "West Bengal"
+  }
+]

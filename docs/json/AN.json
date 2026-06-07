@@ -1,0 +1,16 @@
+{
+  "State": "Andaman and Nicobar",
+  "districts": {
+    "D1": "North and Middle Andaman",
+    "D2": "South Andaman",
+    "D3": "Nicobar"
+  },
+  "rto_columns": ["Dist", "Code", "Office", "Area"],
+  "rto_rows": [
+    ["D1", "AN201", "Baratang", "Baratang"],
+    ["D3", "AN212", "Campbell Bay", "Campbell Bay"],
+    ["D3", "AN211", "Car Nicobar", "Car Nicobar"],
+    ["D2", "AN207", "Little Andaman", "Little Andaman"],
+    ["D2", "AN01", "Port Blair DTO", "Port Blair"]
+  ]
+}

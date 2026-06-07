@@ -1,0 +1,17 @@
+{
+  "State": "Chandigarh",
+  "districts": {
+    "D1": "Chandigarh"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D1", "CH01", "Chandigarh"],
+    ["D1", "CH02", "Chandigarh"],
+    ["D1", "CH03", "Chandigarh"],
+    ["D1", "CH04", "Chandigarh"]
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "State": "Delhi",
+  "districts": {
+    "D1": "Central Delhi",
+    "D2": "East Delhi",
+    "D3": "New Delhi",
+    "D4": "North Delhi",
+    "D5": "North East Delhi",
+    "D6": "North West Delhi",
+    "D7": "South Delhi",
+    "D8": "South West Delhi",
+    "D9": "West Delhi",
+    "D10": "Statewide / Special Units"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D1", "DL06", "South East (Sarai Kale Khan)"],
+    ["D2", "DL07", "East (Mayur Vihar)"],
+    ["D2", "DL13", "North West (Rohini-Ii)"],
+    ["D3", "DL02", "New Delhi (Jam Nagar House)"],
+    ["D4", "DL01", "Old Delhi (Mall Road)"],
+    ["D5", "DL05", "North East (Loni)"],
+    ["D6", "DL08", "Central North (Wazirpur)"],
+    ["D6", "DL11", "Outer North (Rohini-I)"],
+    ["D7", "DL03", "South (Lado Sarai)"],
+    ["D8", "DL12", "North (Burari)"],
+    ["D8", "DL09", "South West (Dwarka)"],
+    ["D9", "DL04", "West (Hari Nagar)"],
+    ["D9", "DL10", "Central (Raja Garden)"],
+    ["D10", "DL53", "Auto Unit Hq"],
+    ["D10", "DL51", "Rajpur Road/Viu Burari"],
+    ["D10", "DL52", "Taxi Unit Hq"]
+  ]
+}

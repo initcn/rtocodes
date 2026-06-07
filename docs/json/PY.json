@@ -1,0 +1,24 @@
+{
+  "State": "Puducherry",
+  "districts": {
+    "D1": "Karaikal",
+    "D2": "Mahe",
+    "D3": "Puducherry",
+    "D4": "Yanam"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D3", "PY01", "Puducherry"],
+    ["D1", "PY02", "Karaikal"],
+    ["D2", "PY03", "Mahe"],
+    ["D4", "PY04", "Yanam"],
+    ["D3", "PY05", "Oulgaret"],
+    ["D3", "PY11", "Bahour"],
+    ["D3", "PY51", "Villianpur"],
+    ["D3", "PY99", "Check Post"]
+  ]
+}

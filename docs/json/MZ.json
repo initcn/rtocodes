@@ -1,0 +1,35 @@
+{
+  "State": "Mizoram",
+  "districts": {
+    "D1": "Aizawl",
+    "D2": "Lunglei",
+    "D3": "Saiha",
+    "D4": "Champhai",
+    "D5": "Kolasib",
+    "D6": "Serchhip",
+    "D7": "Lawngtlai",
+    "D8": "Mamit",
+    "D9": "Saitual",
+    "D10": "Khawzawl",
+    "D11": "Hnahthial"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D1", "MZ01", "Aizawl DTO"],
+    ["D2", "MZ02", "Lunglei"],
+    ["D3", "MZ03", "Saiha"],
+    ["D4", "MZ04", "Champhai"],
+    ["D5", "MZ05", "Kolasib"],
+    ["D6", "MZ06", "Serchhip"],
+    ["D7", "MZ07", "Lawngtlai"],
+    ["D8", "MZ08", "Mamit"],
+    ["D9", "MZ09", "Saitual"],
+    ["D10", "MZ10", "Khawzawl"],
+    ["D11", "MZ11", "Hnahthial"],
+    ["D1", "MZ29", "Aizawl Rural"]
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "State": "Meghalaya",
+  "districts": {
+    "D1": "North Garo Hills",
+    "D2": "East Garo Hills",
+    "D3": "South Garo Hills",
+    "D4": "West Garo Hills",
+    "D5": "South West Garo Hills",
+    "D6": "West Jaintia Hills",
+    "D7": "East Jaintia Hills",
+    "D8": "East Khasi Hills",
+    "D9": "West Khasi Hills",
+    "D10": "South West Khasi Hills",
+    "D11": "Eastern West Khasi Hills",
+    "D12": "Ri-Bhoi"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D6", "ML04", "Jowai"],
+    ["D8", "ML05", "Shillong"],
+    ["D9", "ML06", "Nongstoin"],
+    ["D2", "ML07", "Williamnagar"],
+    ["D4", "ML08", "Tura"],
+    ["D3", "ML09", "Baghmara"],
+    ["D12", "ML10", "Nongpoh"],
+    ["D7", "ML11", "Khliehriat"],
+    ["D10", "ML12", "Mawkyrwat"],
+    ["D1", "ML13", "Resubelpara"],
+    ["D5", "ML14", "Ampati"],
+    ["D11", "ML15", "Mairang"]
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "State": "Sikkim",
+  "districts": {
+    "D1": "Gangtok",
+    "D2": "Mangan",
+    "D3": "Pakyong",
+    "D4": "Soreng",
+    "D5": "Namchi",
+    "D6": "Gyalshing",
+    "D_Special": "Special/Statewide"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D1", "SK01", "RTO Gangtok"],
+    ["D6", "SK02", "Gyalsing"],
+    ["D2", "SK03", "Mangan"],
+    ["D5", "SK04", "Jorethang"],
+    ["D5", "SK05", "Namchi"],
+    ["D4", "SK06", "Soreng"],
+    ["D3", "SK07", "Pakyong"],
+    ["D1", "SK08", "Singtam, East Sikkim"],
+    ["D_Special", "SK99", "Office Of The Secretary, STA"]
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "State": "Manipur",
+  "districts": {
+    "D1": "Bishnupur",
+    "D2": "Chandel",
+    "D3": "Churachandpur",
+    "D4": "Imphal East",
+    "D5": "Imphal West",
+    "D6": "Jiribam/Kangpokpi",
+    "D7": "Senapati",
+    "D8": "Tamenglong",
+    "D9": "Tengnoupal",
+    "D10": "Thoubal",
+    "D11": "Ukhrul",
+    "D_Special": "Special/Statewide"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D5", "MN01", "Imphal West"],
+    ["D3", "MN02", "Churachandpur"],
+    ["D6", "MN03", "Kangpokpi"],
+    ["D10", "MN04", "Thoubal"],
+    ["D1", "MN05", "Bishnupur"],
+    ["D4", "MN06", "Imphal East"],
+    ["D11", "MN07", "Ukhrul"],
+    ["D7", "MN08", "Senapati"],
+    ["D2", "MN09", "Chandel"],
+    ["D8", "MN10", "Tamenglong"],
+    ["D9", "MN11", "Tengnoupal"],
+    ["D_Special", "MN12", "Dto, Kamjong"],
+    ["D_Special", "MN13", "Dto, Kakching"],
+    ["D_Special", "MN14", "Dto, Jiribam"],
+    ["D_Special", "MN15", "Dto, Noney"],
+    ["D_Special", "MN16", "Dto, Pherzawl"],
+    ["D_Special", "MN99", "Sta Manipur"]
+  ]
+}

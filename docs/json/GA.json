@@ -1,0 +1,24 @@
+{
+  "State": "Goa",
+  "districts": {
+    "D1": "North Goa",
+    "D2": "South Goa"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D1", "GA03", "Mapusa Rto"],
+    ["D1", "GA04", "Bicholim Rto"],
+    ["D2", "GA05", "Ponda Rto"],
+    ["D2", "GA06", "Vasco Rto"],
+    ["D1", "GA07", "Panaji Rto"],
+    ["D2", "GA08", "Margao Rto"],
+    ["D2", "GA09", "Quepem Rto"],
+    ["D2", "GA10", "Canacona Rto"],
+    ["D1", "GA11", "Pernem Rto"],
+    ["D2", "GA12", "Dharbandora Rto"]
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "State": "Dadra and Nagar Haveli and Daman and Diu",
+  "districts": {
+    "D1": "Dadra and Nagar Haveli and Daman and Diu"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D1", "DD01", "Silvassa"],
+    ["D1", "DD02", "Diu"],
+    ["D1", "DD03", "Daman"]
+  ]
+}

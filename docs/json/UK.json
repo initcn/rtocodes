@@ -1,0 +1,47 @@
+{
+  "State": "Uttarakhand",
+  "districts": {
+    "D1": "Almora",
+    "D2": "Bageshwar",
+    "D3": "Chamoli",
+    "D4": "Champawat",
+    "D5": "Dehradun",
+    "D6": "Haridwar",
+    "D7": "Nainital",
+    "D8": "Pauri Garhwal",
+    "D9": "Pithoragarh",
+    "D10": "Rudraprayag",
+    "D11": "Tehri Garhwal",
+    "D12": "Udham Singh Nagar",
+    "D13": "Uttarkashi",
+    "D_Special": "Special/Statewide"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D1", "UK01", "Almora RTO"],
+    ["D2", "UK02", "Bageshwar ARTO"],
+    ["D4", "UK03", "Tanakpur ARTO"],
+    ["D7", "UK04", "Haldwani RTO"],
+    ["D9", "UK05", "Pithoragarh ARTO"],
+    ["D12", "UK06", "Udham Singh Nagar ARTO"],
+    ["D5", "UK07", "Dehradun RTO"],
+    ["D6", "UK08", "Haridwar ARTO"],
+    ["D11", "UK09", "Tehri ARTO"],
+    ["D13", "UK10", "Uttarkashi ARTO"],
+    ["D3", "UK11", "Karanprayag ARTO"],
+    ["D_Special", "UK111", "State Transport Authority"],
+    ["D8", "UK12", "Pauri RTO"],
+    ["D10", "UK13", "Rudraprayag ARTO"],
+    ["D5", "UK14", "Rishikesh ARTO"],
+    ["D8", "UK15", "Kotdwar ARTO"],
+    ["D5", "UK16", "Vikas Nagar ARTO"],
+    ["D6", "UK17", "Roorkee ARTO"],
+    ["D12", "UK18", "Kashipur ARTO"],
+    ["D7", "UK19", "Ramnagar ARTO"],
+    ["D1", "UK20", "Ranikhet ARTO"]
+  ]
+}

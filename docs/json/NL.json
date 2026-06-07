@@ -1,0 +1,34 @@
+{
+  "State": "Nagaland",
+  "districts": {
+    "D1": "Chumoukedima District",
+    "D2": "Dimapur District",
+    "D3": "Kohima District",
+    "D4": "Mokokchung District",
+    "D5": "Mon District",
+    "D6": "Niuland District",
+    "D7": "Phek District",
+    "D8": "Tuensang District",
+    "D9": "Wokha District",
+    "D10": "Zunheboto District"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D3", "NL01", "Kohima RTO"],
+    ["D4", "NL02", "Mokokchung RTO"],
+    ["D8", "NL03", "Tuensang DTO"],
+    ["D5", "NL04", "Mon DTO"],
+    ["D9", "NL05", "Wokha DTO"],
+    ["D10", "NL06", "Zunheboto DTO"],
+    ["D1", "NL07", "Dimapur DTO"],
+    ["D2", "NL07", "Dimapur DTO"],
+    ["D6", "NL07", "Dimapur Dto"],
+    ["D7", "NL08", "Phek DTO"],
+    ["D3", "NL09", "Entire Nagaland - Govt Vehicles (Non-Transport)"],
+    ["D3", "NL10", "Entire Nagaland - Govt Vehicles (Transport)"]
+  ]
+}

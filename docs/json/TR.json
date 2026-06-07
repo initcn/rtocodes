@@ -1,0 +1,28 @@
+{
+  "State": "Tripura",
+  "districts": {
+    "D1": "Dhalai",
+    "D2": "Gomati",
+    "D3": "Khowai",
+    "D4": "Sipahijala",
+    "D5": "Unakoti",
+    "D6": "North Tripura",
+    "D7": "South Tripura",
+    "D8": "West Tripura"
+  },
+  "rto_columns": [
+    "Dist",
+    "Code",
+    "Office"
+  ],
+  "rto_rows": [
+    ["D8", "TR01", "West Tripura JTC"],
+    ["D5", "TR02", "Unakoti DTO"],
+    ["D2", "TR03", "Gomati DTO"],
+    ["D1", "TR04", "Dhalai DTO"],
+    ["D6", "TR05", "North Tripura DTO"],
+    ["D3", "TR06", "Khowai DTO"],
+    ["D4", "TR07", "Sepahijala DTO"],
+    ["D7", "TR08", "South Tripura DTO"]
+  ]
+}
